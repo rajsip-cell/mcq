@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Column Chromatography MCQ Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="quiz-header">
+            <h1>Column Chromatography Interactive Quiz</h1>
+            <p class="quiz-subtitle">Test your knowledge of column chromatography principles and applications</p>
+        </header>
+
+        <div class="quiz-container">
+            <!-- Progress Bar -->
+            <div class="progress-container">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="progress-text" id="progressText">Question 1 of 30</div>
+            </div>
+
+            <!-- Quiz Section -->
+            <div class="quiz-section" id="quizSection">
+                <div class="question-container">
+                    <h2 class="question-number" id="questionNumber">Question 1</h2>
+                    <p class="question-text" id="questionText">Loading question...</p>
+                </div>
+
+                <div class="options-container" id="optionsContainer">
+                    <div class="option">
+                        <input type="radio" id="optionA" name="answer" value="A">
+                        <label for="optionA" class="option-label">
+                            <span class="option-letter">A</span>
+                            <span class="option-text" id="optionAText">Option A</span>
+                        </label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="optionB" name="answer" value="B">
+                        <label for="optionB" class="option-label">
+                            <span class="option-letter">B</span>
+                            <span class="option-text" id="optionBText">Option B</span>
+                        </label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="optionC" name="answer" value="C">
+                        <label for="optionC" class="option-label">
+                            <span class="option-letter">C</span>
+                            <span class="option-text" id="optionCText">Option C</span>
+                        </label>
+                    </div>
+                    <div class="option">
+                        <input type="radio" id="optionD" name="answer" value="D">
+                        <label for="optionD" class="option-label">
+                            <span class="option-letter">D</span>
+                            <span class="option-text" id="optionDText">Option D</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Answer Status -->
+                <div class="answer-status hidden" id="answerStatus">
+                    <div class="status-message" id="statusMessage"></div>
+                    <div class="explanation" id="explanation"></div>
+                </div>
+
+                <!-- Navigation Buttons -->
+                <div class="navigation-container">
+                    <button class="btn btn--secondary" id="prevBtn" disabled>Previous</button>
+                    <button class="btn btn--primary" id="submitBtn">Submit Answer</button>
+                    <button class="btn btn--secondary hidden" id="nextBtn">Next Question</button>
+                </div>
+            </div>
+
+            <!-- Results Section -->
+            <div class="results-section hidden" id="resultsSection">
+                <div class="results-container">
+                    <h2>Quiz Completed!</h2>
+                    <div class="score-display">
+                        <div class="score-circle">
+                            <span class="score-number" id="finalScore">0</span>
+                            <span class="score-total">/ 30</span>
+                        </div>
+                        <div class="score-percentage" id="scorePercentage">0%</div>
+                    </div>
+                    <div class="score-message" id="scoreMessage"></div>
+                    <div class="results-actions">
+                        <button class="btn btn--primary" id="restartBtn">Restart Quiz</button>
+                        <button class="btn btn--outline" id="reviewBtn">Review Answers</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review Section -->
+            <div class="review-section hidden" id="reviewSection">
+                <h2>Answer Review</h2>
+                <div class="review-summary">
+                    <div class="summary-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" id="correctAnswers">0</span>
+                            <span class="stat-label">Correct</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" id="incorrectAnswers">0</span>
+                            <span class="stat-label">Incorrect</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-list" id="reviewList"></div>
+                <div class="review-actions">
+                    <button class="btn btn--primary" id="backToResultsBtn">Back to Results</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
